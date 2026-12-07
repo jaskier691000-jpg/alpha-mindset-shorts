@@ -349,7 +349,8 @@
       "lang": "en",
       "topic": "be-the-example",
       "title": "Be the example",
-      "when": "2026-12-07T13:40:00"
+      "when": "2026-12-07T13:40:00",
+      "checked": true
     },
     {
       "id": "6b16a765dd6ee2dbc7144ad7",
