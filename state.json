@@ -355,7 +355,8 @@
       "lang": "en",
       "topic": "your-eighty-year-old-self",
       "title": "Your eighty year old self",
-      "when": "2026-12-09T17:07:00"
+      "when": "2026-12-09T17:07:00",
+      "checked": true
     },
     {
       "id": "6b197937fe6b48c332d9e25a",
