@@ -361,14 +361,16 @@
       "lang": "en",
       "topic": "what-would-you-do-without-fear",
       "title": "What would you do without fear",
-      "when": "2026-12-10T18:52:00"
+      "when": "2026-12-10T18:52:00",
+      "checked": true
     },
     {
       "id": "6b1ae49cc58260f812858733",
       "lang": "en",
       "topic": "delete-the-apps",
       "title": "Delete the apps",
-      "when": "2026-12-10T21:09:00"
+      "when": "2026-12-10T21:09:00",
+      "checked": true
     },
     {
       "id": "6b1ae729391142ec178a3f2b",
