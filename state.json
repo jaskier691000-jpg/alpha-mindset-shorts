@@ -370,7 +370,8 @@
       "lang": "en",
       "topic": "protect-your-family",
       "title": "Protect your family",
-      "when": "2026-12-13T18:13:00"
+      "when": "2026-12-13T18:13:00",
+      "checked": true
     },
     {
       "id": "6b1ecf8e5e7b6bfec9cf8266",
