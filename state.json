@@ -373,7 +373,8 @@
       "lang": "en",
       "topic": "life-is-short",
       "title": "Life is short",
-      "when": "2026-12-14T18:38:00"
+      "when": "2026-12-14T18:38:00",
+      "checked": true
     },
     {
       "id": "6b2026947424bf7c2f896828",
