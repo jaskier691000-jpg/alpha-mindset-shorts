@@ -381,7 +381,8 @@
       "lang": "en",
       "topic": "step-into-the-unknown",
       "title": "Step into the unknown",
-      "when": "2026-12-14T21:03:00"
+      "when": "2026-12-14T21:03:00",
+      "checked": true
     },
     {
       "id": "6b2028504fed5a01ea058845",
