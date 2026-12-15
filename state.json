@@ -376,14 +376,16 @@
       "lang": "en",
       "topic": "boredom-is-a-gift",
       "title": "Boredom is a gift",
-      "when": "2026-12-15T13:05:00"
+      "when": "2026-12-15T13:05:00",
+      "checked": true
     },
     {
       "id": "6b20a54ab0eae20780d161c2",
       "lang": "en",
       "topic": "do-it-even-when-you-hate-it",
       "title": "Do it even when you hate it",
-      "when": "2026-12-15T20:38:00"
+      "when": "2026-12-15T20:38:00",
+      "checked": true
     },
     {
       "id": "6b20a7a2c2a3399441fca883",
