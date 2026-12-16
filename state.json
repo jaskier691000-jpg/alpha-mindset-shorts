@@ -371,14 +371,16 @@
       "lang": "en",
       "topic": "attract-do-not-chase",
       "title": "Attract do not chase",
-      "when": "2026-12-16T02:18:00"
+      "when": "2026-12-16T02:18:00",
+      "checked": true
     },
     {
       "id": "6b21e713b736c73b5d614a9e",
       "lang": "en",
       "topic": "invest-in-yourself",
       "title": "Invest in yourself",
-      "when": "2026-12-16T13:16:00"
+      "when": "2026-12-16T13:16:00",
+      "checked": true
     },
     {
       "id": "6b21e8d228e64f0ca90262c7",
