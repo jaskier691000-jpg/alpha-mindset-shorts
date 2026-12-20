@@ -1,2 +1,2 @@
 Changed every night by the Claude task "All channels - start daily videos": it starts the daily video job.
-last signal: 2026-12-20 09:29 UTC
+last signal: 2026-12-20 09:30 UTC
