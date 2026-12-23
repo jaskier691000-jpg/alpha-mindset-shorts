@@ -400,7 +400,8 @@
       "lang": "en",
       "topic": "speak-up",
       "title": "Speak up",
-      "when": "2026-12-23T12:25:00"
+      "when": "2026-12-23T12:25:00",
+      "checked": true
     },
     {
       "id": "6b2b3187b3bf8e8551402b75",
