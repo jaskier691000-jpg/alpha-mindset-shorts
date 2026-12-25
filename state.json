@@ -406,7 +406,8 @@
       "lang": "en",
       "topic": "start-again",
       "title": "Start again",
-      "when": "2026-12-25T12:42:00"
+      "when": "2026-12-25T12:42:00",
+      "checked": true
     },
     {
       "id": "6b2dd569d9f412189ac295ca",
