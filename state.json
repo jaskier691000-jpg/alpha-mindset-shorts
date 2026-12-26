@@ -409,7 +409,8 @@
       "lang": "en",
       "topic": "earn-respect-quietly",
       "title": "Earn respect quietly",
-      "when": "2026-12-26T12:50:00"
+      "when": "2026-12-26T12:50:00",
+      "checked": true
     },
     {
       "id": "6b2f8934f753d17d47bff469",
