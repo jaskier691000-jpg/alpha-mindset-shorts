@@ -418,7 +418,8 @@
       "lang": "en",
       "topic": "second-chances",
       "title": "Second chances",
-      "when": "2026-12-29T12:44:00"
+      "when": "2026-12-29T12:44:00",
+      "checked": true
     },
     {
       "id": "6b331c159a7e5321d2045381",
