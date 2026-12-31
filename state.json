@@ -425,7 +425,8 @@
       "lang": "en",
       "topic": "enjoy-your-own-company",
       "title": "Enjoy your own company",
-      "when": "2026-12-31T12:36:00"
+      "when": "2026-12-31T12:36:00",
+      "checked": true
     },
     {
       "id": "6b35bcd2dca5a4f2dde6bbf0",
