@@ -428,7 +428,8 @@
       "lang": "en",
       "topic": "a-new-year-starts-now",
       "title": "A new year starts now",
-      "when": "2027-01-01T13:16:00"
+      "when": "2027-01-01T13:16:00",
+      "checked": true
     },
     {
       "id": "6b370ed2bd8a2f93ac22ddc4",
